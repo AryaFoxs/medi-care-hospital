@@ -77,13 +77,22 @@ export default function Navbar({ onOpenAppointment }: NavbarProps) {
                 </svg>
               </div>
               <div className="hidden sm:block">
-                <span className="text-xl font-bold text-primary-600 dark:text-primary-400">
+                <span className={cn(
+                  "text-xl font-bold transition-colors",
+                  isScrolled ? "text-primary-600 dark:text-primary-400" : "text-white"
+                )}>
                   Medi
                 </span>
-                <span className="text-xl font-bold text-accent-600 dark:text-accent-400">
+                <span className={cn(
+                  "text-xl font-bold transition-colors",
+                  isScrolled ? "text-accent-600 dark:text-accent-400" : "text-accent-200"
+                )}>
                   Care
                 </span>
-                <p className="text-xs text-neutral-500 dark:text-neutral-400 -mt-1">
+                <p className={cn(
+                  "text-xs -mt-1 transition-colors",
+                  isScrolled ? "text-neutral-500 dark:text-neutral-400" : "text-neutral-300"
+                )}>
                   Hospital
                 </p>
               </div>
@@ -96,10 +105,20 @@ export default function Navbar({ onOpenAppointment }: NavbarProps) {
                   key={link.href}
                   href={link.href}
                   className={cn(
-                    'px-4 py-2 rounded-lg font-medium transition-all duration-200',
-                    isActiveLink(link.href)
-                      ? 'text-primary-600 dark:text-primary-400 bg-primary-50 dark:bg-primary-900/30'
-                      : 'text-neutral-600 dark:text-neutral-300 hover:text-primary-600 dark:hover:text-primary-400 hover:bg-neutral-100 dark:hover:bg-neutral-800'
+                    'relative px-4 py-2 rounded-lg font-medium transition-all duration-200',
+                    
+                    // Animated Underline (Pseudo-element)
+                    'after:absolute after:bottom-1.5 after:left-4 after:right-4 after:h-[2px] after:origin-center after:scale-x-0 after:transition-transform after:duration-300 hover:after:scale-x-100',
+                    
+                    // Scrolled State
+                    isScrolled && 'after:bg-primary-600 dark:after:bg-primary-400',
+                    isScrolled && isActiveLink(link.href) && 'text-primary-600 dark:text-primary-400 font-bold',
+                    isScrolled && !isActiveLink(link.href) && 'text-neutral-600 dark:text-neutral-300 hover:text-primary-600 dark:hover:text-primary-400',
+                    
+                    // Transparent State
+                    !isScrolled && 'after:bg-white',
+                    !isScrolled && isActiveLink(link.href) && 'text-white font-bold',
+                    !isScrolled && !isActiveLink(link.href) && 'text-white/90 hover:text-white'
                   )}
                 >
                   {link.label}
@@ -136,11 +155,16 @@ export default function Navbar({ onOpenAppointment }: NavbarProps) {
               {/* Mobile Menu Button */}
               <button
                 onClick={() => setIsMenuOpen(true)}
-                className="lg:hidden p-2 rounded-lg hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
+                className={cn(
+                  "lg:hidden p-2 rounded-lg transition-colors",
+                  isScrolled 
+                    ? "hover:bg-neutral-100 dark:hover:bg-neutral-800 text-neutral-700 dark:text-neutral-300" 
+                    : "hover:bg-white/10 text-white"
+                )}
                 aria-label="Open menu"
               >
                 <svg
-                  className="w-6 h-6 text-neutral-700 dark:text-neutral-300"
+                  className="w-6 h-6"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
