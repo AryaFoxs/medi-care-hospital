@@ -1,0 +1,292 @@
+{
+  "services": [
+    {
+      "slug": "emergency",
+      "title": "Emergency Services",
+      "shortDescription": "24/7 emergency care with rapid response and advanced life support.",
+      "description": "Our Emergency Department provides round-the-clock critical care services with state-of-the-art equipment and highly trained medical professionals. We handle all types of medical emergencies including cardiac arrests, trauma cases, stroke, and acute medical conditions. Our triage system ensures patients receive care based on the severity of their condition.",
+      "icon": "IconAmbulance",
+      "heroImage": "/images/emergency.jpg",
+      "features": [
+        "24/7 availability with no appointment needed",
+        "Advanced cardiac life support (ACLS)",
+        "Pediatric emergency care",
+        "Trauma surgery capabilities",
+        "On-site diagnostic imaging"
+      ],
+      "equipment": [
+        {
+          "name": "Defibrillator Units",
+          "description": "Latest automated external defibrillators for cardiac emergencies"
+        },
+        {
+          "name": "Trauma Bay",
+          "description": "Fully equipped trauma resuscitation bay with monitoring systems"
+        },
+        {
+          "name": "CT Scanner",
+          "description": "Rapid imaging for stroke and trauma patients"
+        },
+        {
+          "name": "Ventilators",
+          "description": "Advanced mechanical ventilation for respiratory emergencies"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What should I bring to the emergency room?",
+          "answer": "Bring your ID, insurance card, list of current medications, and any relevant medical records if available."
+        },
+        {
+          "question": "How long is the typical wait time?",
+          "answer": "Wait times vary based on patient volume and severity. Critical cases are seen immediately. Our average wait time is 15-30 minutes."
+        },
+        {
+          "question": "Do you treat children in the emergency room?",
+          "answer": "Yes, we have pediatric emergency specialists available 24/7 to treat infants, children, and adolescents."
+        }
+      ],
+      "relatedSpecialties": ["Emergency Medicine", "Kardiologi", "Neurologi"]
+    },
+    {
+      "slug": "cardiology",
+      "title": "Cardiology",
+      "shortDescription": "Comprehensive heart care from prevention to advanced cardiac procedures.",
+      "description": "Our Cardiology Department offers complete cardiovascular care including diagnostic testing, interventional procedures, and cardiac rehabilitation. Our team of experienced cardiologists uses the latest technology to diagnose and treat heart conditions, from common issues like hypertension to complex cases requiring surgical intervention.",
+      "icon": "IconHeartbeat",
+      "heroImage": "/images/cardiology.jpg",
+      "features": [
+        "Non-invasive cardiac imaging",
+        "Interventional cardiology procedures",
+        "Electrophysiology services",
+        "Heart failure management",
+        "Cardiac rehabilitation program"
+      ],
+      "equipment": [
+        {
+          "name": "Cardiac Catheterization Lab",
+          "description": "State-of-the-art cath lab for angiography and interventions"
+        },
+        {
+          "name": "Echocardiography Suite",
+          "description": "Advanced ultrasound imaging for heart structure and function"
+        },
+        {
+          "name": "Holter Monitoring",
+          "description": "24-48 hour continuous heart rhythm monitoring"
+        },
+        {
+          "name": "Stress Testing Equipment",
+          "description": "Treadmill and pharmacological stress testing capabilities"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What are the warning signs of a heart attack?",
+          "answer": "Chest pain or discomfort, shortness of breath, pain in arms/back/neck/jaw, nausea, and cold sweats. Seek immediate medical attention if experiencing these symptoms."
+        },
+        {
+          "question": "How often should I have my heart checked?",
+          "answer": "Adults over 40 should have annual cardiovascular screenings. Those with risk factors may need more frequent monitoring."
+        },
+        {
+          "question": "Do you perform heart surgery?",
+          "answer": "Yes, we offer cardiac surgery including bypass surgery, valve repair/replacement, and minimally invasive heart procedures."
+        }
+      ],
+      "relatedSpecialties": ["Kardiologi"]
+    },
+    {
+      "slug": "neurology",
+      "title": "Neurology",
+      "shortDescription": "Expert care for brain, spine, and nervous system conditions.",
+      "description": "Our Neurology Department provides comprehensive care for disorders of the brain, spinal cord, nerves, and muscles. From headaches and epilepsy to stroke and neurodegenerative diseases, our neurologists use advanced diagnostic tools and treatment approaches to help patients manage their conditions and improve quality of life.",
+      "icon": "IconBrain",
+      "heroImage": "/images/neurology.jpg",
+      "features": [
+        "Stroke center with rapid response team",
+        "Epilepsy monitoring unit",
+        "Movement disorder clinic",
+        "Memory and cognitive assessment",
+        "Neurorehabilitation services"
+      ],
+      "equipment": [
+        {
+          "name": "MRI Suite",
+          "description": "3T MRI for detailed brain and spine imaging"
+        },
+        {
+          "name": "EEG Laboratory",
+          "description": "Continuous and routine electroencephalography"
+        },
+        {
+          "name": "EMG/Nerve Conduction",
+          "description": "Electromyography for nerve and muscle disorders"
+        },
+        {
+          "name": "Neuro-navigation System",
+          "description": "Precision guidance for neurosurgical procedures"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What conditions does neurology treat?",
+          "answer": "We treat headaches, epilepsy, stroke, Parkinson's disease, multiple sclerosis, neuropathy, dementia, and many other nervous system conditions."
+        },
+        {
+          "question": "What are the signs of a stroke?",
+          "answer": "Remember FAST: Face drooping, Arm weakness, Speech difficulty, Time to call emergency. Every minute counts in stroke treatment."
+        },
+        {
+          "question": "Do I need a referral to see a neurologist?",
+          "answer": "While referrals are helpful, they are not always required. Contact our scheduling team to discuss your needs."
+        }
+      ],
+      "relatedSpecialties": ["Neurologi"]
+    },
+    {
+      "slug": "pediatrics",
+      "title": "Pediatrics",
+      "shortDescription": "Specialized healthcare for infants, children, and adolescents.",
+      "description": "Our Pediatric Department provides comprehensive medical care for children from birth through adolescence. Our child-friendly environment and specially trained staff ensure your child receives compassionate care while addressing their unique health needs. We offer preventive care, treatment for acute and chronic conditions, and developmental assessments.",
+      "icon": "IconBabyCarriage",
+      "heroImage": "/images/pediatrics.jpg",
+      "features": [
+        "Well-child checkups and immunizations",
+        "Pediatric emergency care",
+        "Developmental screening",
+        "Adolescent medicine",
+        "Chronic disease management"
+      ],
+      "equipment": [
+        {
+          "name": "Pediatric ICU",
+          "description": "Specialized intensive care for critically ill children"
+        },
+        {
+          "name": "Neonatal Care Unit",
+          "description": "Advanced care for premature and sick newborns"
+        },
+        {
+          "name": "Child-sized Equipment",
+          "description": "Age-appropriate medical devices and monitoring"
+        },
+        {
+          "name": "Play Therapy Room",
+          "description": "Therapeutic play areas for patient comfort and assessment"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What age range does pediatrics cover?",
+          "answer": "We treat patients from newborns (0 days) through 18 years of age. For some chronic conditions, we may continue care into young adulthood."
+        },
+        {
+          "question": "How often should my child see the pediatrician?",
+          "answer": "Newborns need frequent visits, then regular checkups at 2, 4, 6, 9, 12, 15, 18, 24 months, and annually thereafter."
+        },
+        {
+          "question": "What vaccines does my child need?",
+          "answer": "We follow the national immunization schedule and can provide a personalized vaccination plan for your child."
+        }
+      ],
+      "relatedSpecialties": ["Pediatri"]
+    },
+    {
+      "slug": "orthopedics",
+      "title": "Orthopedics",
+      "shortDescription": "Bone, joint, and musculoskeletal care from diagnosis to rehabilitation.",
+      "description": "Our Orthopedic Department specializes in the diagnosis, treatment, and rehabilitation of conditions affecting bones, joints, muscles, ligaments, and tendons. Whether you have a sports injury, arthritis, fracture, or need joint replacement, our orthopedic surgeons and specialists provide personalized care to help you regain mobility and reduce pain.",
+      "icon": "IconBone",
+      "heroImage": "/images/orthopedics.jpg",
+      "features": [
+        "Joint replacement surgery",
+        "Sports medicine clinic",
+        "Spine surgery",
+        "Fracture care",
+        "Physical therapy and rehabilitation"
+      ],
+      "equipment": [
+        {
+          "name": "Arthroscopy Suite",
+          "description": "Minimally invasive joint surgery capabilities"
+        },
+        {
+          "name": "Digital X-ray",
+          "description": "High-resolution bone and joint imaging"
+        },
+        {
+          "name": "Bone Density Scanner",
+          "description": "DEXA scanning for osteoporosis assessment"
+        },
+        {
+          "name": "Rehabilitation Gym",
+          "description": "Full-service physical therapy facility"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How long is recovery from joint replacement?",
+          "answer": "Most patients walk within 24 hours of surgery. Full recovery typically takes 3-6 months depending on the joint and individual factors."
+        },
+        {
+          "question": "Do you treat sports injuries?",
+          "answer": "Yes, our sports medicine team treats acute injuries, overuse conditions, and provides performance optimization for athletes of all levels."
+        },
+        {
+          "question": "When should I see an orthopedist?",
+          "answer": "If you have persistent joint pain, limited mobility, swelling, or have suffered an injury affecting your bones or joints."
+        }
+      ],
+      "relatedSpecialties": ["Ortopedi"]
+    },
+    {
+      "slug": "laboratory",
+      "title": "Laboratory Services",
+      "shortDescription": "Comprehensive diagnostic testing with fast and accurate results.",
+      "description": "Our Clinical Laboratory provides a full range of diagnostic testing services to support accurate diagnosis and treatment monitoring. Using advanced automated analyzers and quality control protocols, we deliver reliable results quickly. Our laboratory is staffed by experienced pathologists and medical technologists available around the clock.",
+      "icon": "IconMicroscope",
+      "heroImage": "/images/laboratory.jpg",
+      "features": [
+        "Blood chemistry panels",
+        "Hematology testing",
+        "Microbiology and cultures",
+        "Pathology services",
+        "Point-of-care testing"
+      ],
+      "equipment": [
+        {
+          "name": "Automated Analyzers",
+          "description": "High-throughput chemistry and hematology analyzers"
+        },
+        {
+          "name": "Molecular Diagnostics",
+          "description": "PCR and genetic testing capabilities"
+        },
+        {
+          "name": "Blood Bank",
+          "description": "Fully equipped blood bank with cross-matching services"
+        },
+        {
+          "name": "Histopathology Lab",
+          "description": "Tissue processing and microscopic analysis"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do I need to fast before blood tests?",
+          "answer": "Some tests require fasting (8-12 hours). Our staff will inform you of any special preparation when scheduling."
+        },
+        {
+          "question": "How long until I get my results?",
+          "answer": "Routine tests are available within 24 hours. Some specialized tests may take 3-5 days. STAT tests are prioritized."
+        },
+        {
+          "question": "Can I get my test results online?",
+          "answer": "Yes, results are available through our patient portal once reviewed and released by the physician."
+        }
+      ],
+      "relatedSpecialties": []
+    }
+  ]
+}
